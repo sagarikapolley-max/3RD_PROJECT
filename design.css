@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    background: #2463d3;
+    font-family: Arial;
+}
+
+.box {
+    width: 450px;
+    background: white;
+    margin: 80px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.top {
+    display: flex;
+    gap: 10px;
+}
+
+.top input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.top button {
+    background: #2463d3;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+}
+
+.task {
+    background: #d5ecef;
+    padding: 12px;
+    margin-top: 12px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 5px;
+}
+
+.delete {
+    background: #1f2c86;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 10px;
+    cursor: pointer;
+}
